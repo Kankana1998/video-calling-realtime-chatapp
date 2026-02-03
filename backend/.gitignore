@@ -1,0 +1,17 @@
+node_modules
+.env
+.DS_Store
+dist
+.vscode
+npm-debug.log
+yarn-error.log
+coverage
+.idea
+.env/
+*.log
+*.tsbuildinfo
+.cache
+uploads/
+*.sqlite
+*.sqlite3
+*.pem
